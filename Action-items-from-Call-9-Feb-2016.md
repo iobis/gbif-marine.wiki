@@ -5,6 +5,7 @@ There is agreement on the [7 steps](How to serve your datasets from your OBIS no
 However, it is not clear in what capacity OBIS nodes should register at GBIF. 
 
 **ACTION**: 
+
 1. OBIS nodes to describe their preferred registration with GBIF in [issue 5](https://github.com/iobis/gbif-marine/issues/5) as follows:
 
 The OBIS node prefers to register as a new GBIF Publisher in the following way:
@@ -34,6 +35,7 @@ Look at those 2 examples:
 #GBIF to OBIS
 
 **ACTION**
+
 1. ask write access to the following spreadsheet with marine datasets in GBIF: https://docs.google.com/spreadsheets/d/1Bp0rqGKtwyOV-fbGvMia0ufjQwPdnt7O0L-rjfzHfn4/edit?usp=sharing
 1. identify which datasets are already on OBIS (add the resource_ID to column B)
 1. check the datasets that belong to your country/region
@@ -45,4 +47,5 @@ Look at those 2 examples:
 1. It is suggested that if GBIF publishers have IPT and hold marine datasets, that, provided they have the documentation, could apply the OBIS standards and best practices, and become an OBIS node (examples are Canadensys, Australian Antarctic Data Centre…) and be harvested directly by iOBIS. It would _not_ make sense to transfer high quality datasets from IPTs to OBIS node IPTs, especially when those datasets are regularly updated.
 
 **ACTION**
+
 1. Ward will enquire again with GBIF how they will deal with potential duplicate datasets. See [issue 9](https://github.com/iobis/gbif-marine/issues/9)
