@@ -1,6 +1,6 @@
 ### Create a new resource
 
-![](create_resource.png)
+![](create_resource_2.png)
 
 ### Connect to database
 
