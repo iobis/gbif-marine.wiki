@@ -4,4 +4,4 @@ Welcome to the gbif-marine wiki
 
 - [Moving datasets from iOBIS to node IPT](Moving datasets from iOBIS to node IPT)
 
-- [How to serve datasets from GBIF to iOBIS?](How to serve datasets from GBIF to iOBIS?)
+- [How to serve datasets from GBIF to iOBIS](How to serve datasets from GBIF to iOBIS)
