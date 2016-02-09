@@ -1,5 +1,4 @@
-welcome to the GBIF-marine wiki
+Welcome to the gbif-marine wiki
 
-[How to serve your datasets from your OBIS node to GBIF](How to serve your datasets from your OBIS node to GBIF)
-
-[Moving datasets from iOBIS to node IPT](Moving datasets from iOBIS to node IPT)
+- [How to serve your datasets from your OBIS node to GBIF](How to serve your datasets from your OBIS node to GBIF)
+- [Moving datasets from iOBIS to node IPT](Moving datasets from iOBIS to node IPT)
