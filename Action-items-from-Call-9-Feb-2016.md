@@ -40,7 +40,7 @@ Look at those 2 examples:
 
 **ACTION**
 
-1. ask write access to the following spreadsheet with marine datasets in GBIF: https://docs.google.com/spreadsheets/d/1Bp0rqGKtwyOV-fbGvMia0ufjQwPdnt7O0L-rjfzHfn4/edit?usp=sharing
+1. ask write access to the following spreadsheet listing marine datasets in GBIF: https://docs.google.com/spreadsheets/d/1Bp0rqGKtwyOV-fbGvMia0ufjQwPdnt7O0L-rjfzHfn4/edit?usp=sharing
 1. identify which datasets are already on OBIS (add the resource_ID to column B)
 1. check the datasets that belong to your country/region
 1. add comments : e.g. indicate priority (high, medium or low) to column C. Priority can be given to datasets on DiGIR, high number of marine records and high fraction of marine records
