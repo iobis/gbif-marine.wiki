@@ -1,6 +1,6 @@
 ### Create a new resource
 
-![](create_resource.png)
+<img src="create_resource.png" style="border: 1px solid #aaaaaa" />
 
 ### Connect to database
 
