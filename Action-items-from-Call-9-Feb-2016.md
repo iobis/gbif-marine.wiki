@@ -1,4 +1,4 @@
-**present**: EurOBIS, OBIS-USA, OBIS-Canada, OBIS-OTN, OBIS-Australia, Antarctic OBIS, Arctic OBIS, Caribbean OBIS, SEAOBIS, SWP-OBIS.
+**Present**: EurOBIS, OBIS-USA, OBIS-Canada, OBIS-OTN, OBIS-Australia, Antarctic OBIS, Arctic OBIS, Caribbean OBIS, SEAOBIS, SWP-OBIS.
 **Absent**: OPI-OBIS, ArCOD, MicrOBIS, ArOBIS, ESP-OBIS, BrOBIS, AfrOBIS, OBIS Senegal, BlackSea OBIS, OBIS China, OBIS Japan, OBIS Korea, PEGO-OBIS  
 
 
