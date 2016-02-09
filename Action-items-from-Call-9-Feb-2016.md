@@ -1,6 +1,6 @@
 #OBIS to GBIF
 
-There is agreement on the [7 steps](How to serve your datasets from your OBIS node to GBIF).
+There is agreement on the [8 steps](How to serve your datasets from your OBIS node to GBIF).
 
 However, it is not clear in what capacity OBIS nodes should register at GBIF. 
 
