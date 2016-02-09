@@ -1,3 +1,7 @@
+**present**: EurOBIS, OBIS-USA, OBIS-Canada, OBIS-OTN, OBIS-Australia, Antarctic OBIS, Arctic OBIS, Caribbean OBIS, SEAOBIS, SWP-OBIS.
+**Absent**: OPI-OBIS, ArCOD, MicrOBIS, ArOBIS, ESP-OBIS, BrOBIS, AfrOBIS, OBIS Senegal, BlackSea OBIS, OBIS China, OBIS Japan, OBIS Korea, PEGO-OBIS  
+
+
 #OBIS to GBIF
 
 There is agreement on the [8 steps](How to serve your datasets from your OBIS node to GBIF).
