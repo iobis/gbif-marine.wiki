@@ -12,6 +12,13 @@ Enter the database credentials and the query (make sure the resource id is corre
 
 ![](query.png)
 
+The query should look like this:
+
+```sql
+select *
+from obis.vdarwincore
+where "OBIS_Resource_Id" = 141 -- change resource id
+```
 ### Add mapping
 
 Add a `Darwin Core Occurrence` mapping.
