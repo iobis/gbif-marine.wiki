@@ -7,6 +7,7 @@ However, it is not clear in what capacity OBIS nodes should register at GBIF.
 **ACTION**: OBIS nodes to describe their preferred registration with GBIF in [issue 5](https://github.com/iobis/gbif-marine/issues/5) as follows:
 
 The OBIS node prefers to register as a new GBIF Publisher in the following way:
+
 1. as its institution name
 1. as its institution name (OBIS Node Acronym)
 1. as OBIS node name (OBIS Node Acronym)
