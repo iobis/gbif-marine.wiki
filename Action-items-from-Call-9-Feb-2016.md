@@ -14,8 +14,8 @@ However, it is not clear in what capacity OBIS nodes should register at GBIF.
 
 The OBIS node prefers to register as a new GBIF Publisher in the following way:
 
-1. as its institution name
-1. as its institution name (OBIS Node Acronym)
+1. as its institution name (please include your OBIS node role in the description)
+1. as its institution name (OBIS Node Acronym) (please include your OBIS node role in the description)
 1. as OBIS node name (OBIS Node Acronym)
 
 The OBIS node prefers to register its IPT Installation in the following way:
