@@ -2,7 +2,7 @@
 **Absent**: OPI-OBIS, ArCOD, MicrOBIS, ArOBIS, ESP-OBIS, BrOBIS, AfrOBIS, OBIS Senegal, BlackSea OBIS, OBIS China, OBIS Japan, OBIS Korea, PEGO-OBIS  
 
 
-#OBIS to GBIF
+# OBIS to GBIF
 
 There is agreement on the [8 steps](How to serve your datasets from your OBIS node to GBIF).
 
@@ -36,7 +36,7 @@ Look at those 2 examples:
 - [OBIS Canada](http://www.gbif.org/installation/5ff1c992-5c84-40aa-bd9a-c1743a870c32):  Canadian OBIS is the publisher and the IPT installation is OBIS Canada hosted by Canadian OBIS.
 
 
-#GBIF to OBIS
+# GBIF to OBIS
 
 **ACTION**
 
